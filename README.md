@@ -1,4 +1,6 @@
 <!-- You read the source before trusting the render. We will get along. ourbando@proton.me -->
+[![my 2026 on gitsquashed](https://gitsquashed.com/api/badge?username=ourbando)](https://gitsquashed.com/ourbando)
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/Ourbando/Ourbando/main/assets/hero.gif" width="760" alt="Pixel film: a small green creature rides its own pipeline around a looping world, is refused at the diamond gate with a red flash, gets a lightbulb idea, passes when the gate turns green through the green run-chamber while the vault seals the record, blows a bug infestation off the pipes in a moonlit grove, rests by an aurora-lit cove with a lighthouse, then rides on home as the world wraps around" />
   <br/>
